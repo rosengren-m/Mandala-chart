@@ -1,2 +1,2 @@
-# jortikkam-portfolio
+# Mandala Chart - Personal Goals
 Portfolio
